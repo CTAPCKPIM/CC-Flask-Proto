@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment folder
+venv/
+env/
+
+# IDE/Editor files (e.g., VS Code cache)
+.vscode/
+.idea/
+
+# Flask/Gunicorn files
+instance/
+.flaskenv

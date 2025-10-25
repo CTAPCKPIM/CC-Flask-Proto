@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Utility App</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        h1 { color: #333; }
+        .utility-item { margin: 20px 0; padding: 10px; border: 1px solid #eee; display: inline-block; min-width: 300px; border-radius: 8px;}
+        strong { color: #007bff; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+    <h1>PaaS Utility Demo ☁️</h1>
+    
+    <div class="utility-item">
+        <h2>📅 Current Date</h2>
+        <p>Today's Date: <strong>{{ date }}</strong></p>
+    </div>
+    
+    <div class="utility-item">
+        <h2>⏱️ Current Time (UTC)</h2>
+        <p>Time: <strong>{{ time }}</strong></p>
+    </div>
+
+    <div class="utility-item">
+        <h2>🎲 Randomizer (1-6)</h2>
+        <p>Result: <strong>{{ random_number }}</strong></p>
+    </div>
+    
+    <p style="margin-top: 40px; font-size: 0.8em; color: #666;">
+        Deployed via Render.com
+    </p>
+</body>
+</html>
